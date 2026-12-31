@@ -14,21 +14,9 @@
 - **بحث فوري + تصفية بالتصنيفات + مفضلة + نسخ ومشاركة**.
 - **ترميز آمن لـ `tel://`** بتحويل `#` إلى `%23` للعمل السليم على نظام iOS.
 
-## البناء التلقائي عبر GitHub Actions (بدون Mac)
-يحتوي المشروع على ملف سير العمل:
-```text
-.github/workflows/build-ios.yml
-```
-### خطوات الاستخدام:
-1. أنشئ مستودعاً جديداً على **GitHub**.
 2. فك ضغط ملف `OoredooUSSD.zip` وارفع جميع الملفات (بما فيها المجلد المخفي `.github/`) إلى الفرع `main`.
 3. افتح تبويب **Actions** في المستودع، وسيبدأ البناء تلقائياً (أو اضغط **Run workflow** يدوياً).
 4. بعد اكتمال البناء، حمّل ملف **`OoredooUSSD-iOS15-unsigned-ipa`** من قسم **Artifacts**.
 5. يمكنك تثبيت ملف `.ipa` غير الموقع على جهاز iPhone باستخدام أدوات التوقيع مثل **Sideloadly** أو **AltStore** أو **TrollStore**.
 
-## طريقة التشغيل والبناء على Mac (Xcode)
-```bash
-brew install xcodegen
-xcodegen generate --spec project.yml
-open OoredooUSSD.xcodeproj
-```
+هد التطبيع معمول خصيصا لي iPhone 7 الدي لا يدغم تطبيق الرسمي اما هدا بديل غير رسمي
