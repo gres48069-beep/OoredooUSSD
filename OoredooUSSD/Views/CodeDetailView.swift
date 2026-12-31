@@ -112,7 +112,7 @@ struct CodeDetailView: View {
                         HStack {
                             Image(systemName: item.actionType.systemImage)
                             Text(item.actionType.actionTitle)
-                                .fontWeight(.bold)
+                                .font(.system(weight: .bold))
                         }
                         .frame(maxWidth: .infinity)
                         .padding(.vertical, 14)
@@ -141,7 +141,7 @@ struct CodeDetailView: View {
                             HStack {
                                 Image(systemName: copiedFeedback ? "checkmark.circle.fill" : "doc.on.doc")
                                 Text(copiedFeedback ? "تم النسخ" : "نسخ الرمز")
-                                    .fontWeight(.semibold)
+                                    .font(.system(weight: .semibold))
                             }
                             .frame(maxWidth: .infinity)
                             .padding(.vertical, 12)
@@ -156,7 +156,7 @@ struct CodeDetailView: View {
                             HStack {
                                 Image(systemName: "square.and.arrow.up")
                                 Text("مشاركة")
-                                    .fontWeight(.semibold)
+                                    .font(.system(weight: .semibold))
                             }
                             .frame(maxWidth: .infinity)
                             .padding(.vertical, 12)
@@ -289,3 +289,4 @@ struct CodeDetailView: View {
         }
     }
 }
+
