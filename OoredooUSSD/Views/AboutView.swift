@@ -14,7 +14,7 @@ struct AboutView: View {
                                 .fill(Color(red: 237 / 255, green: 28 / 255, blue: 36 / 255))
                                 .frame(width: 56, height: 56)
                             Text("USSD")
-                                .font(.system(.caption, weight: .heavy))
+                                .font(.system(size: 12, weight: .heavy, design: .default))
                                 .foregroundColor(.white)
                         }
 

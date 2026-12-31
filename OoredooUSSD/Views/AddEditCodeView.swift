@@ -67,7 +67,7 @@ struct AddEditCodeView: View {
                     Button("حفظ") {
                         save()
                     }
-                    .font(.system(.body, weight: .bold))
+                    .font(.system(size: 17, weight: .bold, design: .default))
                     .disabled(!isValid)
                 }
             }

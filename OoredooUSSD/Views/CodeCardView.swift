@@ -25,7 +25,7 @@ struct CodeCardView: View {
 
                 // شارة نوع الإجراء
                 Label(item.actionType.label, systemImage: item.actionType.systemImage)
-                    .font(.system(.caption2, weight: .semibold))
+                    .font(.system(size: 15, weight: .semibold, design: .default))
                     .foregroundColor(.secondary)
                     .padding(.horizontal, 7)
                     .padding(.vertical, 4)
@@ -59,7 +59,7 @@ struct CodeCardView: View {
 
                 if item.isCustom {
                     Text("مضاف يدوياً")
-                        .font(.system(.caption2, weight: .medium))
+                        .font(.system(size: 15, weight: .medium, design: .default))
                         .foregroundColor(.teal)
                         .padding(.horizontal, 6)
                         .padding(.vertical, 2)
@@ -67,7 +67,7 @@ struct CodeCardView: View {
                         .cornerRadius(5)
                 } else if !item.parameters.isEmpty {
                     Text("يحتاج إدخال بيانات")
-                        .font(.system(.caption2, weight: .medium))
+                        .font(.system(size: 15, weight: .medium, design: .default))
                         .foregroundColor(.orange)
                         .padding(.horizontal, 6)
                         .padding(.vertical, 2)

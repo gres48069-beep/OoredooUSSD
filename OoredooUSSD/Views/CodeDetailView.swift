@@ -36,7 +36,7 @@ struct CodeDetailView: View {
                 // بطاقة الرمز الرئيسية
                 VStack(spacing: 12) {
                     Label(item.category.rawValue, systemImage: item.category.icon)
-                        .font(.system(.caption, weight: .semibold))
+                        .font(.system(size: 12, weight: .semibold, design: .default))
                         .foregroundColor(item.category.tintColor)
                         .padding(.horizontal, 12)
                         .padding(.vertical, 5)
@@ -51,7 +51,7 @@ struct CodeDetailView: View {
                         .padding(.horizontal, 8)
 
                     Text(item.title)
-                        .font(.system(.title3, weight: .bold))
+                        .font(.system(size: 20, weight: .bold, design: .default))
                         .multilineTextAlignment(.center)
 
                     HStack(spacing: 8) {
@@ -84,7 +84,7 @@ struct CodeDetailView: View {
                         ForEach(item.parameters) { param in
                             VStack(alignment: .leading, spacing: 6) {
                                 Text(param.title)
-                                    .font(.system(.subheadline, weight: .semibold))
+                                    .font(.system(size: 15, weight: .semibold, design: .default))
 
                                 TextField(param.hint, text: binding(for: param.placeholder))
                                     .keyboardType(param.isNumeric ? .numberPad : .default)
@@ -112,7 +112,7 @@ struct CodeDetailView: View {
                         HStack {
                             Image(systemName: item.actionType.systemImage)
                             Text(item.actionType.actionTitle)
-                                .font(.system(.body, weight: .bold))
+                                .font(.system(size: 17, weight: .bold, design: .default))
                         }
                         .frame(maxWidth: .infinity)
                         .padding(.vertical, 14)
@@ -141,7 +141,7 @@ struct CodeDetailView: View {
                             HStack {
                                 Image(systemName: copiedFeedback ? "checkmark.circle.fill" : "doc.on.doc")
                                 Text(copiedFeedback ? "تم النسخ" : "نسخ الرمز")
-                                    .font(.system(.body, weight: .semibold))
+                                    .font(.system(size: 17, weight: .semibold, design: .default))
                             }
                             .frame(maxWidth: .infinity)
                             .padding(.vertical, 12)
@@ -156,7 +156,7 @@ struct CodeDetailView: View {
                             HStack {
                                 Image(systemName: "square.and.arrow.up")
                                 Text("مشاركة")
-                                    .font(.system(.body, weight: .semibold))
+                                    .font(.system(size: 17, weight: .semibold, design: .default))
                             }
                             .frame(maxWidth: .infinity)
                             .padding(.vertical, 12)
@@ -280,7 +280,7 @@ struct CodeDetailView: View {
     private func detailSection(title: String, icon: String, color: Color, content: String) -> some View {
         VStack(alignment: .leading, spacing: 6) {
             Label(title, systemImage: icon)
-                .font(.system(.subheadline, weight: .bold))
+                .font(.system(size: 15, weight: .bold, design: .default))
                 .foregroundColor(color)
             Text(content)
                 .font(.body)
