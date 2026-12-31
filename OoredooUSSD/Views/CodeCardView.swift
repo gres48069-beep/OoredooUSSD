@@ -11,7 +11,7 @@ struct CodeCardView: View {
             HStack(alignment: .center, spacing: 8) {
                 // عرض الرمز باتجاه LTR حتى لا ينعكس * و # مع واجهة اللغة العربية
                 Text(item.displayCode)
-                    .font(.system(.headline, design: .monospaced).weight(.bold))
+                    .font(.system(.headline, design: .monospaced))
                     .foregroundColor(Color(red: 237 / 255, green: 28 / 255, blue: 36 / 255))
                     .padding(.horizontal, 10)
                     .padding(.vertical, 5)
@@ -25,7 +25,7 @@ struct CodeCardView: View {
 
                 // شارة نوع الإجراء
                 Label(item.actionType.label, systemImage: item.actionType.systemImage)
-                    .font(.caption2.weight(.semibold))
+                    .font(.system(.caption2, weight: .semibold))
                     .foregroundColor(.secondary)
                     .padding(.horizontal, 7)
                     .padding(.vertical, 4)
@@ -59,7 +59,7 @@ struct CodeCardView: View {
 
                 if item.isCustom {
                     Text("مضاف يدوياً")
-                        .font(.caption2.weight(.medium))
+                        .font(.system(.caption2, weight: .medium))
                         .foregroundColor(.teal)
                         .padding(.horizontal, 6)
                         .padding(.vertical, 2)
@@ -67,7 +67,7 @@ struct CodeCardView: View {
                         .cornerRadius(5)
                 } else if !item.parameters.isEmpty {
                     Text("يحتاج إدخال بيانات")
-                        .font(.caption2.weight(.medium))
+                        .font(.system(.caption2, weight: .medium))
                         .foregroundColor(.orange)
                         .padding(.horizontal, 6)
                         .padding(.vertical, 2)

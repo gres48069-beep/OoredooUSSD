@@ -23,7 +23,7 @@ struct CustomCodesView: View {
                             showingAddSheet = true
                         } label: {
                             Label("إضافة رمز جديد", systemImage: "plus")
-                                .font(.system(weight: .semibold))
+                                .font(.system(.body, weight: .semibold))
                                 .padding(.horizontal, 20)
                                 .padding(.vertical, 10)
                                 .background(Color(red: 237 / 255, green: 28 / 255, blue: 36 / 255))

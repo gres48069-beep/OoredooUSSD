@@ -86,7 +86,7 @@ struct CodeListView: View {
             .overlay(alignment: .bottom) {
                 if let message = toastMessage {
                     Text(message)
-                        .font(.subheadline.weight(.medium))
+                        .font(.system(.subheadline, weight: .medium))
                         .foregroundColor(.white)
                         .padding(.horizontal, 16)
                         .padding(.vertical, 10)
@@ -106,7 +106,7 @@ struct CodeListView: View {
                 Image(systemName: icon)
                     .font(.caption)
                 Text(title)
-                    .font(.caption.weight(.semibold))
+                    .font(.system(.caption, weight: .semibold))
             }
             .padding(.horizontal, 12)
             .padding(.vertical, 7)
